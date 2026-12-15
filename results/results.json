@@ -8,5 +8,20 @@
   "pct_sessions_unknown_channel": 32.9,
   "pct_sessions_self_referral": 17.72,
   "pct_sessions_outside_baseline": 50.62,
-  "total_bytes_processed": 11149920465
+  "funnel_headline": "open",
+  "funnel_closed_view_item_sessions": 77020,
+  "funnel_open_view_item_sessions": 77020,
+  "funnel_closed_add_to_cart_sessions": 15167,
+  "funnel_open_add_to_cart_sessions": 15188,
+  "funnel_closed_begin_checkout_sessions": 5416,
+  "funnel_open_begin_checkout_sessions": 11106,
+  "funnel_closed_shipping_sessions": 3119,
+  "funnel_open_shipping_sessions": 11105,
+  "funnel_closed_payment_sessions": 2438,
+  "funnel_open_payment_sessions": 6815,
+  "funnel_closed_purchase_sessions": 1792,
+  "funnel_open_purchase_sessions": 4848,
+  "closed_funnel_purchase_sessions_dropped": 3056,
+  "closed_funnel_pct_purchase_sessions_dropped": 63.04,
+  "total_bytes_processed": 11669935143
 }

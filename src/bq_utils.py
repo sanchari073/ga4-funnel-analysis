@@ -18,6 +18,20 @@ def _fmt_bytes(n: int) -> str:
     return f"{n:,} bytes ({n / 2**20:,.2f} MiB)"
 
 
+def dry_run_bytes(client: bigquery.Client, sql_path: str | Path) -> int:
+    """Dry-run a .sql file and return the bytes it would process, without running it.
+
+    I use this for cost comparisons, where running the expensive side would
+    defeat the point.
+    """
+    sql_path = Path(sql_path)
+    # Cache off so the estimate reflects a real scan.
+    cfg = bigquery.QueryJobConfig(dry_run=True, use_query_cache=False)
+    n = client.query(sql_path.read_text(), job_config=cfg).total_bytes_processed or 0
+    print(f"[{sql_path.name}] dry run only: {_fmt_bytes(n)}")
+    return n
+
+
 def run_sql_file(
     client: bigquery.Client,
     sql_path: str | Path,

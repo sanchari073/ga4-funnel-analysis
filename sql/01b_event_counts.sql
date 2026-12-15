@@ -1,8 +1,8 @@
 -- 01b_event_counts.sql
--- Builds: nothing (profile). Event volume by event_name, with the spec's
--- funnel steps marked.
+-- Builds: nothing (profile). Event volume by event_name, with my seven
+-- funnel steps (the standard GA4 e-commerce sequence) marked.
 -- Why: the funnel only works if the GA4 e-commerce events actually exist.
--- I full-join against the spec's step list so a missing step shows up as
+-- I full-join against my step list so a missing step shows up as
 -- a row with 0 events instead of silently disappearing.
 
 WITH counts AS (
@@ -13,7 +13,7 @@ WITH counts AS (
   WHERE _TABLE_SUFFIX BETWEEN '20201101' AND '20210131'
   GROUP BY event_name
 ),
-spec_funnel AS (
+funnel_steps AS (
   SELECT * FROM UNNEST([
     STRUCT('session_start' AS event_name, 1 AS step),
     ('view_item', 2),
@@ -26,11 +26,11 @@ spec_funnel AS (
 )
 SELECT
   COALESCE(c.event_name, f.event_name)                          AS event_name,
-  f.step                                                        AS spec_funnel_step,
+  f.step                                                        AS funnel_step,
   c.event_name IS NOT NULL                                      AS in_data,
   COALESCE(c.events, 0)                                         AS events,
   ROUND(100 * COALESCE(c.events, 0) / SUM(c.events) OVER (), 2) AS pct_of_events
 FROM counts AS c
-FULL OUTER JOIN spec_funnel AS f
+FULL OUTER JOIN funnel_steps AS f
   ON c.event_name = f.event_name
 ORDER BY f.step IS NULL, f.step, events DESC;

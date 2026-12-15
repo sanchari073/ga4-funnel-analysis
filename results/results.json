@@ -2,5 +2,11 @@
   "dataset_event_count": 4295584,
   "dataset_user_count": 270154,
   "dataset_day_count": 92,
-  "total_bytes_processed": 9876762697
+  "sessions_total": 360129,
+  "pct_sessions_obfuscated": 6.64,
+  "pct_sessions_no_session_source": 26.26,
+  "pct_sessions_unknown_channel": 32.9,
+  "pct_sessions_self_referral": 17.72,
+  "pct_sessions_outside_baseline": 50.62,
+  "total_bytes_processed": 11149920465
 }

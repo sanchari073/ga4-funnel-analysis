@@ -1,5 +1,6 @@
 {
   "dataset_event_count": 4295584,
   "dataset_user_count": 270154,
-  "dataset_day_count": 92
+  "dataset_day_count": 92,
+  "total_bytes_processed": 5702323565
 }

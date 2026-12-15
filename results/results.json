@@ -23,5 +23,7 @@
   "funnel_open_purchase_sessions": 4848,
   "closed_funnel_purchase_sessions_dropped": 3056,
   "closed_funnel_pct_purchase_sessions_dropped": 63.04,
-  "total_bytes_processed": 11669935143
+  "item_revenue_usd": 340601.0,
+  "item_vs_session_revenue_gap_usd": 46.0,
+  "total_bytes_processed": 14332755587
 }

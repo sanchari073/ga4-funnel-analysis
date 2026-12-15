@@ -1,0 +1,119 @@
+week_start,iso_year,iso_week,days_in_week_covered,channel_group,outside_baseline,sessions,purchase_sessions,conversion_rate,transactions,revenue_usd,black_friday_week,cyber_monday_week,christmas_week
+2020-10-26,2020,44,1,Affiliate,False,3,0,0.0,0,0.0,False,False,False
+2020-10-26,2020,44,1,Direct,False,350,3,0.008571428571428572,3,146.0,False,False,False
+2020-10-26,2020,44,1,No session source,True,795,0,0.0,0,0.0,False,False,False
+2020-10-26,2020,44,1,Obfuscated,True,185,1,0.005405405405405406,1,34.0,False,False,False
+2020-10-26,2020,44,1,Organic Search,False,621,5,0.008051529790660225,6,303.0,False,False,False
+2020-10-26,2020,44,1,Paid Search,False,59,0,0.0,0,0.0,False,False,False
+2020-10-26,2020,44,1,Referral,False,172,2,0.011627906976744186,2,107.0,False,False,False
+2020-10-26,2020,44,1,Self-referral,True,440,2,0.004545454545454545,2,183.0,False,False,False
+2020-11-02,2020,45,7,Affiliate,False,73,0,0.0,0,0.0,False,False,False
+2020-11-02,2020,45,7,Direct,False,3002,24,0.007994670219853431,26,1786.0,False,False,False
+2020-11-02,2020,45,7,No session source,True,5996,0,0.0,0,0.0,False,False,False
+2020-11-02,2020,45,7,Obfuscated,True,1962,9,0.0045871559633027525,11,916.0,False,False,False
+2020-11-02,2020,45,7,Organic Search,False,6066,86,0.014177382129904385,93,7304.0,False,False,False
+2020-11-02,2020,45,7,Other,False,3,0,0.0,0,0.0,False,False,False
+2020-11-02,2020,45,7,Paid Search,False,630,2,0.0031746031746031746,2,137.0,False,False,False
+2020-11-02,2020,45,7,Referral,False,1944,46,0.023662551440329218,59,3567.0,False,False,False
+2020-11-02,2020,45,7,Self-referral,True,5315,82,0.015428033866415804,100,8110.0,False,False,False
+2020-11-09,2020,46,7,Affiliate,False,107,0,0.0,0,0.0,False,False,False
+2020-11-09,2020,46,7,Direct,False,2748,17,0.006186317321688501,17,871.0,False,False,False
+2020-11-09,2020,46,7,No session source,True,4089,0,0.0,0,0.0,False,False,False
+2020-11-09,2020,46,7,Obfuscated,True,1689,12,0.007104795737122558,13,745.0,False,False,False
+2020-11-09,2020,46,7,Organic Search,False,6358,126,0.01981755268952501,138,8045.0,False,False,False
+2020-11-09,2020,46,7,Paid Search,False,582,2,0.003436426116838488,2,146.0,False,False,False
+2020-11-09,2020,46,7,Referral,False,2009,74,0.03683424589347934,74,4874.0,False,False,False
+2020-11-09,2020,46,7,Self-referral,True,4926,110,0.022330491270807957,121,8932.0,False,False,False
+2020-11-16,2020,47,7,Affiliate,False,96,0,0.0,0,0.0,False,False,False
+2020-11-16,2020,47,7,Direct,False,3192,18,0.005639097744360902,19,994.0,False,False,False
+2020-11-16,2020,47,7,No session source,True,5031,0,0.0,0,0.0,False,False,False
+2020-11-16,2020,47,7,Obfuscated,True,1861,8,0.004298764105319721,8,215.0,False,False,False
+2020-11-16,2020,47,7,Organic Search,False,7397,148,0.0200081113965121,163,10725.0,False,False,False
+2020-11-16,2020,47,7,Paid Search,False,612,3,0.004901960784313725,3,71.0,False,False,False
+2020-11-16,2020,47,7,Referral,False,2241,94,0.04194556001784917,97,6283.0,False,False,False
+2020-11-16,2020,47,7,Self-referral,True,5484,103,0.018781911013858496,111,8261.0,False,False,False
+2020-11-23,2020,48,7,Affiliate,False,62,0,0.0,0,0.0,True,False,False
+2020-11-23,2020,48,7,Direct,False,3411,34,0.009967751392553504,34,2003.0,True,False,False
+2020-11-23,2020,48,7,No session source,True,6276,0,0.0,0,0.0,True,False,False
+2020-11-23,2020,48,7,Obfuscated,True,2105,22,0.010451306413301662,23,1749.0,True,False,False
+2020-11-23,2020,48,7,Organic Search,False,7582,189,0.024927459773146927,205,15899.0,True,False,False
+2020-11-23,2020,48,7,Other,False,11,6,0.5454545454545454,6,528.0,True,False,False
+2020-11-23,2020,48,7,Paid Search,False,672,3,0.004464285714285714,3,356.0,True,False,False
+2020-11-23,2020,48,7,Referral,False,2189,94,0.0429419826404751,104,6446.0,True,False,False
+2020-11-23,2020,48,7,Self-referral,True,5472,167,0.030519005847953216,187,13165.0,True,False,False
+2020-11-30,2020,49,7,Affiliate,False,57,0,0.0,0,0.0,False,True,False
+2020-11-30,2020,49,7,Direct,False,3852,34,0.008826583592938734,36,1751.0,False,True,False
+2020-11-30,2020,49,7,No session source,True,6483,1,0.00015424957581366652,1,12.0,False,True,False
+2020-11-30,2020,49,7,Obfuscated,True,2335,25,0.010706638115631691,29,2016.0,False,True,False
+2020-11-30,2020,49,7,Organic Search,False,8633,213,0.02467276728831229,225,13374.0,False,True,False
+2020-11-30,2020,49,7,Other,False,19,5,0.2631578947368421,5,345.0,False,True,False
+2020-11-30,2020,49,7,Paid Search,False,820,7,0.00853658536585366,7,616.0,False,True,False
+2020-11-30,2020,49,7,Referral,False,2568,137,0.05334890965732087,149,11214.0,False,True,False
+2020-11-30,2020,49,7,Self-referral,True,6321,168,0.026578073089700997,185,13397.0,False,True,False
+2020-12-07,2020,50,7,Affiliate,False,65,0,0.0,0,0.0,False,False,False
+2020-12-07,2020,50,7,Direct,False,4312,47,0.010899814471243042,49,4419.0,False,False,False
+2020-12-07,2020,50,7,No session source,True,9979,0,0.0,0,0.0,False,False,False
+2020-12-07,2020,50,7,Obfuscated,True,2899,31,0.010693342531907554,33,2145.0,False,False,False
+2020-12-07,2020,50,7,Organic Search,False,10502,265,0.025233288897352886,302,18187.0,False,False,False
+2020-12-07,2020,50,7,Other,False,40,4,0.1,4,525.0,False,False,False
+2020-12-07,2020,50,7,Paid Search,False,907,10,0.011025358324145534,10,518.0,False,False,False
+2020-12-07,2020,50,7,Referral,False,2809,180,0.06407974368102527,199,13799.0,False,False,False
+2020-12-07,2020,50,7,Self-referral,True,7216,235,0.032566518847006655,260,19629.0,False,False,False
+2020-12-14,2020,51,7,Affiliate,False,52,0,0.0,0,0.0,False,False,False
+2020-12-14,2020,51,7,Direct,False,4015,43,0.010709838107098382,65,5146.0,False,False,False
+2020-12-14,2020,51,7,No session source,True,8019,0,0.0,0,0.0,False,False,False
+2020-12-14,2020,51,7,Obfuscated,True,2449,22,0.00898325847284606,23,1445.0,False,False,False
+2020-12-14,2020,51,7,Organic Search,False,9732,192,0.01972872996300863,229,13811.0,False,False,False
+2020-12-14,2020,51,7,Other,False,17,5,0.29411764705882354,5,183.0,False,False,False
+2020-12-14,2020,51,7,Paid Search,False,799,8,0.010012515644555695,8,547.0,False,False,False
+2020-12-14,2020,51,7,Referral,False,2501,109,0.04358256697321072,120,8456.0,False,False,False
+2020-12-14,2020,51,7,Self-referral,True,5827,170,0.02917453234940793,227,17234.0,False,False,False
+2020-12-21,2020,52,7,Affiliate,False,33,0,0.0,0,0.0,False,False,True
+2020-12-21,2020,52,7,Direct,False,2425,19,0.007835051546391752,20,1484.0,False,False,True
+2020-12-21,2020,52,7,No session source,True,6465,0,0.0,0,0.0,False,False,True
+2020-12-21,2020,52,7,Obfuscated,True,1555,10,0.006430868167202572,11,481.0,False,False,True
+2020-12-21,2020,52,7,Organic Search,False,6163,67,0.010871328898263833,72,3713.0,False,False,True
+2020-12-21,2020,52,7,Paid Search,False,506,1,0.001976284584980237,1,26.0,False,False,True
+2020-12-21,2020,52,7,Referral,False,1458,70,0.04801097393689986,75,3879.0,False,False,True
+2020-12-21,2020,52,7,Self-referral,True,3478,66,0.01897642323174238,75,4919.0,False,False,True
+2020-12-28,2020,53,7,Affiliate,False,39,1,0.02564102564102564,1,144.0,False,False,False
+2020-12-28,2020,53,7,Direct,False,2248,10,0.004448398576512456,10,577.0,False,False,False
+2020-12-28,2020,53,7,No session source,True,7020,0,0.0,0,0.0,False,False,False
+2020-12-28,2020,53,7,Obfuscated,True,1392,3,0.0021551724137931034,3,157.0,False,False,False
+2020-12-28,2020,53,7,Organic Search,False,5380,51,0.009479553903345725,67,3069.0,False,False,False
+2020-12-28,2020,53,7,Paid Search,False,465,3,0.0064516129032258064,3,186.0,False,False,False
+2020-12-28,2020,53,7,Referral,False,1204,30,0.024916943521594685,34,3492.0,False,False,False
+2020-12-28,2020,53,7,Self-referral,True,2696,40,0.01483679525222552,43,2610.0,False,False,False
+2021-01-04,2021,1,7,Affiliate,False,44,1,0.022727272727272728,1,23.0,False,False,False
+2021-01-04,2021,1,7,Direct,False,3087,12,0.003887269193391642,14,939.0,False,False,False
+2021-01-04,2021,1,7,No session source,True,10338,0,0.0,0,0.0,False,False,False
+2021-01-04,2021,1,7,Obfuscated,True,1995,9,0.004511278195488722,9,337.0,False,False,False
+2021-01-04,2021,1,7,Organic Search,False,7162,59,0.008237922368053617,59,2991.0,False,False,False
+2021-01-04,2021,1,7,Paid Search,False,617,2,0.0032414910858995136,3,71.0,False,False,False
+2021-01-04,2021,1,7,Referral,False,1651,45,0.027256208358570563,48,2736.0,False,False,False
+2021-01-04,2021,1,7,Self-referral,True,4135,34,0.008222490931076179,35,2281.0,False,False,False
+2021-01-11,2021,2,7,Affiliate,False,55,0,0.0,0,0.0,False,False,False
+2021-01-11,2021,2,7,Direct,False,3224,18,0.005583126550868486,19,1612.0,False,False,False
+2021-01-11,2021,2,7,No session source,True,8235,0,0.0,0,0.0,False,False,False
+2021-01-11,2021,2,7,Obfuscated,True,2033,7,0.003443187407771766,9,628.0,False,False,False
+2021-01-11,2021,2,7,Organic Search,False,7643,84,0.01099044877665838,94,4133.0,False,False,False
+2021-01-11,2021,2,7,Paid Search,False,633,2,0.00315955766192733,2,140.0,False,False,False
+2021-01-11,2021,2,7,Referral,False,1883,56,0.02973977695167286,57,2880.0,False,False,False
+2021-01-11,2021,2,7,Self-referral,True,4001,60,0.014996250937265684,69,3549.0,False,False,False
+2021-01-18,2021,3,7,Affiliate,False,216,0,0.0,0,0.0,False,False,False
+2021-01-18,2021,3,7,Direct,False,1756,15,0.008542141230068337,15,1033.0,False,False,False
+2021-01-18,2021,3,7,No session source,True,8248,0,0.0,0,0.0,False,False,False
+2021-01-18,2021,3,7,Obfuscated,True,1288,24,0.018633540372670808,24,1942.0,False,False,False
+2021-01-18,2021,3,7,Organic Search,False,9183,104,0.011325274964608516,107,7356.0,False,False,False
+2021-01-18,2021,3,7,Paid Search,False,352,4,0.011363636363636364,4,300.0,False,False,False
+2021-01-18,2021,3,7,Referral,False,2114,70,0.033112582781456956,73,4700.0,False,False,False
+2021-01-18,2021,3,7,Self-referral,True,4321,158,0.03656560981254339,173,11411.0,False,False,False
+2021-01-25,2021,4,7,Affiliate,False,439,0,0.0,0,0.0,False,False,False
+2021-01-25,2021,4,7,Direct,False,164,12,0.07317073170731707,12,0.0,False,False,False
+2021-01-25,2021,4,7,No session source,True,7580,0,0.0,0,0.0,False,False,False
+2021-01-25,2021,4,7,Obfuscated,True,163,5,0.03067484662576687,5,0.0,False,False,False
+2021-01-25,2021,4,7,Organic Search,False,11016,88,0.007988380537400145,106,1291.0,False,False,False
+2021-01-25,2021,4,7,Other,False,107,3,0.028037383177570093,3,78.0,False,False,False
+2021-01-25,2021,4,7,Paid Search,False,18,0,0.0,0,0.0,False,False,False
+2021-01-25,2021,4,7,Referral,False,2674,68,0.025430067314884067,70,1156.0,False,False,False
+2021-01-25,2021,4,7,Self-referral,True,4181,134,0.032049748863908156,142,2653.0,False,False,False

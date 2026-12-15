@@ -1,0 +1,83 @@
+level,name,is_placeholder,sessions_viewing,sessions_adding_to_cart,purchase_sessions,purchase_sessions_without_view,units_purchased,item_revenue_usd,view_to_purchase_rate,rankable_by_rate
+item_category,,True,4986,910,206,181,587,7206.0,0.005014039310068191,False
+item_category,(not set),True,9,137,409,409,0,0.0,0.0,False
+item_category,Accessories,False,35,0,794,794,1899,16876.0,0.0,False
+item_category,Accessories/,False,106,3,0,0,0,0.0,0.0,True
+item_category,Android,False,414,86,0,0,0,0.0,0.0,True
+item_category,Apparel,False,3191,673,2627,2355,5052,159511.0,0.08523973675963648,True
+item_category,Backpacks/,False,468,19,0,0,0,0.0,0.0,True
+item_category,Bags,False,2688,356,513,323,1015,22718.0,0.07068452380952381,True
+item_category,Black Lives Matter,False,0,0,2,2,2,104.0,,False
+item_category,Campus Collection,False,1529,467,761,525,2000,18683.0,0.15434924787442772,True
+item_category,Clearance,False,0,0,499,499,872,10910.0,,False
+item_category,Clearance-Accessories/,False,8,0,0,0,0,0.0,0.0,False
+item_category,Drinkware,False,3361,1037,550,223,1043,14898.0,0.09729247247842904,True
+item_category,Eco-Friendly,False,2189,404,0,0,0,0.0,0.0,True
+item_category,Electronics Accessories,False,0,0,41,41,51,519.0,,False
+item_category,Electronics/,False,3,0,0,0,0,0.0,0.0,False
+item_category,Electronics/Electronic Accessories/,False,1,0,0,0,0,0.0,0.0,False
+item_category,Fun,False,3,0,36,36,151,257.0,0.0,False
+item_category,Fun/,False,9,0,0,0,0,0.0,0.0,False
+item_category,Gift Cards,False,0,0,10,10,58,2475.0,,False
+item_category,Google,False,2578,606,232,193,664,3035.0,0.015128006206361521,True
+item_category,Hats,False,97,5,0,0,0,0.0,0.0,False
+item_category,Home/Apparel/,False,6548,1255,0,0,0,0.0,0.0,True
+item_category,Home/Apparel/Hats/,False,6226,2533,0,0,0,0.0,0.0,True
+item_category,Home/Apparel/Kids/,False,2966,732,0,0,0,0.0,0.0,True
+item_category,Home/Apparel/Men's / Unisex/,False,13672,3379,0,0,0,0.0,0.0,True
+item_category,Home/Apparel/Socks/,False,1018,311,0,0,0,0.0,0.0,True
+item_category,Home/Apparel/Women's/,False,4778,1200,0,0,0,0.0,0.0,True
+item_category,Home/Black Lives Matter/,False,20,2,0,0,0,0.0,0.0,False
+item_category,Home/Campus Collection/,False,3142,917,0,0,0,0.0,0.0,True
+item_category,Home/Eco-Friendly/,False,3725,740,0,0,0,0.0,0.0,True
+item_category,Home/Gift Cards/,False,31,9,0,0,0,0.0,0.0,False
+item_category,Home/New/,False,5335,1032,0,0,0,0.0,0.0,True
+item_category,Home/Sale/,False,9763,2840,0,0,0,0.0,0.0,True
+item_category,Home/Shop by Brand/,False,798,181,0,0,0,0.0,0.0,True
+item_category,Home/Shop by Brand/#IamRemarkable/,False,102,32,0,0,0,0.0,0.0,True
+item_category,Home/Shop by Brand/Android/,False,874,198,0,0,0,0.0,0.0,True
+item_category,Home/Shop by Brand/Google Cloud/,False,221,28,0,0,0,0.0,0.0,True
+item_category,Home/Shop by Brand/Google/,False,3234,748,0,0,0,0.0,0.0,True
+item_category,Home/Shop by Brand/YouTube/,False,4754,745,0,0,0,0.0,0.0,True
+item_category,Home/Stationery/,False,2237,605,0,0,0,0.0,0.0,True
+item_category,Home/Stationery/Notebooks/,False,2010,613,0,0,0,0.0,0.0,True
+item_category,Home/Stationery/Stickers/,False,1583,514,0,0,0,0.0,0.0,True
+item_category,Home/Stationery/Writing/,False,976,399,0,0,0,0.0,0.0,True
+item_category,Kid's-Infant/,False,46,13,0,0,0,0.0,0.0,False
+item_category,Kid's-Toddler/,False,3,0,0,0,0,0.0,0.0,False
+item_category,Kids,False,1212,227,0,0,0,0.0,0.0,True
+item_category,Kids-Youth/,False,7,0,0,0,0,0.0,0.0,False
+item_category,Lifestyle,False,2005,429,460,411,765,12869.0,0.024438902743142144,True
+item_category,Lifestyle/,False,2755,585,0,0,0,0.0,0.0,True
+item_category,Lifestyle/Bags/,False,4796,843,0,0,0,0.0,0.0,True
+item_category,Lifestyle/Drinkware/,False,5382,1519,0,0,0,0.0,0.0,True
+item_category,Lifestyle/Small Goods/,False,3951,924,0,0,0,0.0,0.0,True
+item_category,Men's / Unisex,False,7700,1779,0,0,0,0.0,0.0,True
+item_category,Men's T-Shirts,False,372,47,0,0,0,0.0,0.0,True
+item_category,Men's T-Shirts/,False,1810,291,0,0,0,0.0,0.0,True
+item_category,Men's Warm Gear,False,1,0,0,0,0,0.0,0.0,False
+item_category,Men's Warm Gear/,False,5,1,0,0,0,0.0,0.0,False
+item_category,Miscellaneous/,False,1,0,0,0,0,0.0,0.0,False
+item_category,More Bags/,False,9,1,0,0,0,0.0,0.0,False
+item_category,Mugs & Tumblers/,False,242,31,0,0,0,0.0,0.0,True
+item_category,New,False,1499,296,942,860,2038,24759.0,0.05470313542361575,True
+item_category,New-Accessories/,False,1,0,0,0,0,0.0,0.0,False
+item_category,Notebooks,False,746,173,0,0,0,0.0,0.0,True
+item_category,Notebooks & Journals,False,0,0,34,34,101,633.0,,False
+item_category,Office,False,32,4,562,561,1936,8535.0,0.03125,False
+item_category,Office/,False,91,8,0,0,0,0.0,0.0,False
+item_category,Sale,False,7887,2284,0,0,0,0.0,0.0,True
+item_category,Shop by Brand,False,436,121,662,647,1162,16373.0,0.034403669724770644,True
+item_category,Shopping and Totes/,False,36,3,0,0,0,0.0,0.0,False
+item_category,Small Goods,False,3068,666,159,79,188,1653.0,0.02607561929595828,True
+item_category,Stationery,False,1110,308,190,151,677,1482.0,0.03513513513513514,True
+item_category,Uncategorized Items,False,0,0,441,441,763,16273.0,,False
+item_category,Water Bottles,False,5,0,0,0,0,0.0,0.0,False
+item_category,Water Bottles/,False,161,15,0,0,0,0.0,0.0,True
+item_category,Women's,False,3470,867,0,0,0,0.0,0.0,True
+item_category,Women's T-Shirts,False,5,1,0,0,0,0.0,0.0,False
+item_category,Women's T-Shirts/,False,31,4,0,0,0,0.0,0.0,False
+item_category,Women's Warm Gear/,False,1,0,0,0,0,0.0,0.0,False
+item_category,Writing,False,413,149,0,0,0,0.0,0.0,True
+item_category,Writing Instruments,False,0,0,132,132,404,832.0,,False
+item_category,YouTube,False,27,0,0,0,0,0.0,0.0,False

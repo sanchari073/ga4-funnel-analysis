@@ -13,7 +13,8 @@
 --   week has one day.
 -- * Holiday flags mark the week that contains each date. Black Friday
 --   (Nov 27) and Cyber Monday (Nov 30) land in different ISO weeks.
--- * Every channel_group stays as its own row, flagged by outside_baseline.
+-- * Every channel_group stays as its own row, flagged by outside_baseline,
+--   with the same four groups as agg_funnel_by_channel.
 -- * conversion_rate is purchase sessions / sessions, an unrounded fraction.
 
 CREATE OR REPLACE TABLE funnel_analytics.agg_weekly AS
@@ -38,7 +39,7 @@ SELECT
   EXTRACT(ISOWEEK FROM s.week_start)                                AS iso_week,
   w.days_in_week_covered,
   s.channel_group,
-  s.channel_group IN ('Self-referral', 'Obfuscated', 'No session source') AS outside_baseline,
+  s.channel_group IN ('Self-referral', 'Obfuscated', 'No session source', 'Other') AS outside_baseline,
   COUNT(*)                                                          AS sessions,
   COUNTIF(s.has_purchase)                                           AS purchase_sessions,
   SAFE_DIVIDE(COUNTIF(s.has_purchase), COUNT(*))                    AS conversion_rate,

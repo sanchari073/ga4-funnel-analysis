@@ -18,4 +18,6 @@ SELECT
   (SELECT COUNT(DISTINCT IF(black_friday_week, week_start, NULL)) FROM funnel_analytics.agg_weekly) AS black_friday_weeks,
   (SELECT COUNT(DISTINCT IF(cyber_monday_week, week_start, NULL)) FROM funnel_analytics.agg_weekly) AS cyber_monday_weeks,
   (SELECT COUNT(DISTINCT IF(christmas_week, week_start, NULL)) FROM funnel_analytics.agg_weekly)    AS christmas_weeks,
+  (SELECT STRING_AGG(DISTINCT channel_group, ', ' ORDER BY channel_group)
+     FROM funnel_analytics.agg_weekly WHERE outside_baseline)                   AS outside_baseline_groups,
   (SELECT COUNT(*) FROM funnel_analytics.agg_weekly)                             AS agg_rows;

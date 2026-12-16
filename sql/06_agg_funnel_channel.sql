@@ -5,9 +5,11 @@
 -- dashboard's funnel pages, so it has to be small, complete and self-describing.
 --
 -- Choices I made:
--- * Every channel_group stays as its own row, including the three outside
---   my baseline (Self-referral, Obfuscated, No session source), flagged by
---   outside_baseline so I can filter them out of comparisons without losing them.
+-- * Every channel_group stays as its own row, including the four outside
+--   my baseline (Self-referral, Obfuscated, No session source, Other), flagged
+--   by outside_baseline so I can filter them out of comparisons without losing
+--   them. Other is all email (197 sessions), and I don't analyze email as a
+--   channel; I first left it in the baseline and corrected that in Stage 6.
 -- * Step 0 is every session in the segment, so overall_conversion is
 --   sessions at the step / all sessions in the segment.
 -- * Rates are stored as unrounded fractions (0 to 1); I format them where
@@ -46,7 +48,7 @@ long AS (
 )
 SELECT
   channel_group,
-  channel_group IN ('Self-referral', 'Obfuscated', 'No session source') AS outside_baseline,
+  channel_group IN ('Self-referral', 'Obfuscated', 'No session source', 'Other') AS outside_baseline,
   device_category,
   step_order,
   step,

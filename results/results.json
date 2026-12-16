@@ -25,5 +25,35 @@
   "closed_funnel_pct_purchase_sessions_dropped": 63.04,
   "item_revenue_usd": 340601.0,
   "item_vs_session_revenue_gap_usd": 46.0,
-  "total_bytes_processed": 14332755587
+  "conv_rate_by_channel": {
+    "Referral": 3.92,
+    "Organic Search": 1.62,
+    "Direct": 0.81,
+    "Paid Search": 0.61,
+    "Affiliate": 0.15,
+    "No session source": 0.0,
+    "Self-referral": 2.4,
+    "Obfuscated": 0.79,
+    "Other": 11.68
+  },
+  "rev_per_session_by_channel": {
+    "Referral": 2.68,
+    "Organic Search": 1.07,
+    "Direct": 0.6,
+    "Paid Search": 0.41,
+    "Affiliate": 0.12,
+    "No session source": 0.0,
+    "Self-referral": 1.82,
+    "Obfuscated": 0.54,
+    "Other": 8.42
+  },
+  "best_channel": "Referral",
+  "worst_channel": "Affiliate",
+  "biggest_drop_step": "view_item -> add_to_cart",
+  "biggest_drop_pct": 80.28,
+  "mobile_vs_desktop_checkout_gap": -1.58,
+  "channel_ranking_agrees_with_acquisition": false,
+  "heatmap_biggest_gap_cell": "Paid Search: add_shipping_info -> add_payment_info",
+  "heatmap_biggest_gap_pp": -22.5,
+  "total_bytes_processed": 14592210011
 }

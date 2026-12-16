@@ -1,0 +1,28 @@
+channel_group,outside_baseline,device_category,sessions,purchase_sessions,transactions,revenue_usd
+Affiliate,False,desktop,786,2,2,167.0
+Affiliate,False,mobile,524,0,0,0.0
+Affiliate,False,tablet,31,0,0,0.0
+Direct,False,desktop,22079,177,197,14011.0
+Direct,False,mobile,14887,123,136,8256.0
+Direct,False,tablet,820,6,6,494.0
+No session source,True,desktop,54887,1,1,12.0
+No session source,True,mobile,37559,0,0,0.0
+No session source,True,tablet,2108,0,0,0.0
+Obfuscated,True,desktop,13836,119,127,8007.0
+Obfuscated,True,mobile,9549,65,71,4645.0
+Obfuscated,True,tablet,526,4,4,158.0
+Organic Search,False,desktop,59986,950,1045,62378.0
+Organic Search,False,mobile,41141,697,791,46301.0
+Organic Search,False,tablet,2311,30,30,1522.0
+Other,True,desktop,107,12,12,969.0
+Other,True,mobile,86,10,10,630.0
+Other,True,tablet,4,1,1,60.0
+Paid Search,False,desktop,4494,32,32,2287.0
+Paid Search,False,mobile,2997,14,15,690.0
+Paid Search,False,tablet,181,1,1,137.0
+Referral,False,desktop,15799,603,661,43464.0
+Referral,False,mobile,11032,449,477,28738.0
+Referral,False,tablet,586,23,23,1387.0
+Self-referral,True,desktop,36968,853,978,66056.0
+Self-referral,True,mobile,25410,637,712,48083.0
+Self-referral,True,tablet,1435,39,40,2195.0

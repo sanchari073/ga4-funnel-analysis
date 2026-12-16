@@ -1,0 +1,190 @@
+channel_group,outside_baseline,device_category,step_order,step_name,sessions_at_step
+Affiliate,False,desktop,0,session,786
+Affiliate,False,desktop,1,view_item,105
+Affiliate,False,desktop,2,add_to_cart,19
+Affiliate,False,desktop,3,begin_checkout,15
+Affiliate,False,desktop,4,add_shipping_info,15
+Affiliate,False,desktop,5,add_payment_info,5
+Affiliate,False,desktop,6,purchase,2
+Affiliate,False,mobile,0,session,524
+Affiliate,False,mobile,1,view_item,70
+Affiliate,False,mobile,2,add_to_cart,13
+Affiliate,False,mobile,3,begin_checkout,6
+Affiliate,False,mobile,4,add_shipping_info,6
+Affiliate,False,mobile,5,add_payment_info,0
+Affiliate,False,mobile,6,purchase,0
+Affiliate,False,tablet,0,session,31
+Affiliate,False,tablet,1,view_item,4
+Affiliate,False,tablet,2,add_to_cart,1
+Affiliate,False,tablet,3,begin_checkout,2
+Affiliate,False,tablet,4,add_shipping_info,2
+Affiliate,False,tablet,5,add_payment_info,1
+Affiliate,False,tablet,6,purchase,0
+Direct,False,desktop,0,session,22079
+Direct,False,desktop,1,view_item,5047
+Direct,False,desktop,2,add_to_cart,963
+Direct,False,desktop,3,begin_checkout,654
+Direct,False,desktop,4,add_shipping_info,654
+Direct,False,desktop,5,add_payment_info,259
+Direct,False,desktop,6,purchase,177
+Direct,False,mobile,0,session,14887
+Direct,False,mobile,1,view_item,3373
+Direct,False,mobile,2,add_to_cart,600
+Direct,False,mobile,3,begin_checkout,441
+Direct,False,mobile,4,add_shipping_info,441
+Direct,False,mobile,5,add_payment_info,176
+Direct,False,mobile,6,purchase,123
+Direct,False,tablet,0,session,820
+Direct,False,tablet,1,view_item,182
+Direct,False,tablet,2,add_to_cart,33
+Direct,False,tablet,3,begin_checkout,24
+Direct,False,tablet,4,add_shipping_info,24
+Direct,False,tablet,5,add_payment_info,9
+Direct,False,tablet,6,purchase,6
+No session source,True,desktop,0,session,54887
+No session source,True,desktop,1,view_item,3806
+No session source,True,desktop,2,add_to_cart,320
+No session source,True,desktop,3,begin_checkout,2
+No session source,True,desktop,4,add_shipping_info,2
+No session source,True,desktop,5,add_payment_info,2
+No session source,True,desktop,6,purchase,1
+No session source,True,mobile,0,session,37559
+No session source,True,mobile,1,view_item,2491
+No session source,True,mobile,2,add_to_cart,247
+No session source,True,mobile,3,begin_checkout,3
+No session source,True,mobile,4,add_shipping_info,3
+No session source,True,mobile,5,add_payment_info,0
+No session source,True,mobile,6,purchase,0
+No session source,True,tablet,0,session,2108
+No session source,True,tablet,1,view_item,132
+No session source,True,tablet,2,add_to_cart,12
+No session source,True,tablet,3,begin_checkout,0
+No session source,True,tablet,4,add_shipping_info,0
+No session source,True,tablet,5,add_payment_info,0
+No session source,True,tablet,6,purchase,0
+Obfuscated,True,desktop,0,session,13836
+Obfuscated,True,desktop,1,view_item,1918
+Obfuscated,True,desktop,2,add_to_cart,345
+Obfuscated,True,desktop,3,begin_checkout,450
+Obfuscated,True,desktop,4,add_shipping_info,450
+Obfuscated,True,desktop,5,add_payment_info,172
+Obfuscated,True,desktop,6,purchase,119
+Obfuscated,True,mobile,0,session,9549
+Obfuscated,True,mobile,1,view_item,1271
+Obfuscated,True,mobile,2,add_to_cart,248
+Obfuscated,True,mobile,3,begin_checkout,274
+Obfuscated,True,mobile,4,add_shipping_info,274
+Obfuscated,True,mobile,5,add_payment_info,98
+Obfuscated,True,mobile,6,purchase,65
+Obfuscated,True,tablet,0,session,526
+Obfuscated,True,tablet,1,view_item,78
+Obfuscated,True,tablet,2,add_to_cart,14
+Obfuscated,True,tablet,3,begin_checkout,16
+Obfuscated,True,tablet,4,add_shipping_info,16
+Obfuscated,True,tablet,5,add_payment_info,4
+Obfuscated,True,tablet,6,purchase,4
+Organic Search,False,desktop,0,session,59986
+Organic Search,False,desktop,1,view_item,15833
+Organic Search,False,desktop,2,add_to_cart,3017
+Organic Search,False,desktop,3,begin_checkout,2482
+Organic Search,False,desktop,4,add_shipping_info,2481
+Organic Search,False,desktop,5,add_payment_info,1419
+Organic Search,False,desktop,6,purchase,950
+Organic Search,False,mobile,0,session,41141
+Organic Search,False,mobile,1,view_item,10847
+Organic Search,False,mobile,2,add_to_cart,2135
+Organic Search,False,mobile,3,begin_checkout,1771
+Organic Search,False,mobile,4,add_shipping_info,1771
+Organic Search,False,mobile,5,add_payment_info,1003
+Organic Search,False,mobile,6,purchase,697
+Organic Search,False,tablet,0,session,2311
+Organic Search,False,tablet,1,view_item,615
+Organic Search,False,tablet,2,add_to_cart,106
+Organic Search,False,tablet,3,begin_checkout,88
+Organic Search,False,tablet,4,add_shipping_info,88
+Organic Search,False,tablet,5,add_payment_info,46
+Organic Search,False,tablet,6,purchase,30
+Other,True,desktop,0,session,107
+Other,True,desktop,1,view_item,71
+Other,True,desktop,2,add_to_cart,25
+Other,True,desktop,3,begin_checkout,16
+Other,True,desktop,4,add_shipping_info,16
+Other,True,desktop,5,add_payment_info,14
+Other,True,desktop,6,purchase,12
+Other,True,mobile,0,session,86
+Other,True,mobile,1,view_item,53
+Other,True,mobile,2,add_to_cart,21
+Other,True,mobile,3,begin_checkout,15
+Other,True,mobile,4,add_shipping_info,15
+Other,True,mobile,5,add_payment_info,13
+Other,True,mobile,6,purchase,10
+Other,True,tablet,0,session,4
+Other,True,tablet,1,view_item,4
+Other,True,tablet,2,add_to_cart,1
+Other,True,tablet,3,begin_checkout,1
+Other,True,tablet,4,add_shipping_info,1
+Other,True,tablet,5,add_payment_info,1
+Other,True,tablet,6,purchase,1
+Paid Search,False,desktop,0,session,4494
+Paid Search,False,desktop,1,view_item,1008
+Paid Search,False,desktop,2,add_to_cart,166
+Paid Search,False,desktop,3,begin_checkout,109
+Paid Search,False,desktop,4,add_shipping_info,109
+Paid Search,False,desktop,5,add_payment_info,41
+Paid Search,False,desktop,6,purchase,32
+Paid Search,False,mobile,0,session,2997
+Paid Search,False,mobile,1,view_item,612
+Paid Search,False,mobile,2,add_to_cart,98
+Paid Search,False,mobile,3,begin_checkout,67
+Paid Search,False,mobile,4,add_shipping_info,67
+Paid Search,False,mobile,5,add_payment_info,20
+Paid Search,False,mobile,6,purchase,14
+Paid Search,False,tablet,0,session,181
+Paid Search,False,tablet,1,view_item,36
+Paid Search,False,tablet,2,add_to_cart,7
+Paid Search,False,tablet,3,begin_checkout,4
+Paid Search,False,tablet,4,add_shipping_info,4
+Paid Search,False,tablet,5,add_payment_info,3
+Paid Search,False,tablet,6,purchase,1
+Referral,False,desktop,0,session,15799
+Referral,False,desktop,1,view_item,4809
+Referral,False,desktop,2,add_to_cart,1306
+Referral,False,desktop,3,begin_checkout,1119
+Referral,False,desktop,4,add_shipping_info,1119
+Referral,False,desktop,5,add_payment_info,799
+Referral,False,desktop,6,purchase,603
+Referral,False,mobile,0,session,11032
+Referral,False,mobile,1,view_item,3327
+Referral,False,mobile,2,add_to_cart,897
+Referral,False,mobile,3,begin_checkout,774
+Referral,False,mobile,4,add_shipping_info,774
+Referral,False,mobile,5,add_payment_info,595
+Referral,False,mobile,6,purchase,449
+Referral,False,tablet,0,session,586
+Referral,False,tablet,1,view_item,185
+Referral,False,tablet,2,add_to_cart,52
+Referral,False,tablet,3,begin_checkout,39
+Referral,False,tablet,4,add_shipping_info,39
+Referral,False,tablet,5,add_payment_info,33
+Referral,False,tablet,6,purchase,23
+Self-referral,True,desktop,0,session,36968
+Self-referral,True,desktop,1,view_item,12222
+Self-referral,True,desktop,2,add_to_cart,2629
+Self-referral,True,desktop,3,begin_checkout,1545
+Self-referral,True,desktop,4,add_shipping_info,1544
+Self-referral,True,desktop,5,add_payment_info,1174
+Self-referral,True,desktop,6,purchase,853
+Self-referral,True,mobile,0,session,25410
+Self-referral,True,mobile,1,view_item,8457
+Self-referral,True,mobile,2,add_to_cart,1818
+Self-referral,True,mobile,3,begin_checkout,1123
+Self-referral,True,mobile,4,add_shipping_info,1124
+Self-referral,True,mobile,5,add_payment_info,873
+Self-referral,True,mobile,6,purchase,637
+Self-referral,True,tablet,0,session,1435
+Self-referral,True,tablet,1,view_item,464
+Self-referral,True,tablet,2,add_to_cart,95
+Self-referral,True,tablet,3,begin_checkout,66
+Self-referral,True,tablet,4,add_shipping_info,66
+Self-referral,True,tablet,5,add_payment_info,55
+Self-referral,True,tablet,6,purchase,39

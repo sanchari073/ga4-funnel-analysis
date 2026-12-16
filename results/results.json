@@ -55,5 +55,14 @@
   "channel_ranking_agrees_with_acquisition": false,
   "heatmap_biggest_gap_cell": "Paid Search: add_shipping_info -> add_payment_info",
   "heatmap_biggest_gap_pp": -22.5,
-  "total_bytes_processed": 14592210011
+  "holiday_peak_week": "2020-12-07",
+  "holiday_peak_revenue": 59222.0,
+  "top_opportunity": {
+    "channel": "Direct",
+    "step": "add_shipping_info -> add_payment_info",
+    "whatif_revenue": 10543.89,
+    "low": 8882.01,
+    "high": 12165.25
+  },
+  "total_bytes_processed": 15165392693
 }

@@ -76,4 +76,7 @@ Also: [RUNTIME]
    python3.12 -m venv .venv
    .venv/bin/pip install -r requirements.txt
    ```
-5. Run `notebooks/ga4_funnel_analysis.ipynb` top to bottom.
+5. Run `notebooks/ga4_funnel_analysis.ipynb` top to bottom. To run it headless with the settings in `notebooks/nbconvert_config.py` (no run timestamps, so a re-run with unchanged results leaves the notebook unchanged):
+   ```bash
+   .venv/bin/jupyter nbconvert --config notebooks/nbconvert_config.py --to notebook --execute --inplace notebooks/ga4_funnel_analysis.ipynb
+   ```

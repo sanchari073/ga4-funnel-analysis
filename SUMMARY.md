@@ -14,7 +14,7 @@
 
 ## Top opportunity
 
-[RUNTIME] channel at the [RUNTIME] step: about $[RUNTIME] if that step converted at the site average. This is a what-if estimate, not a forecast.
+[RUNTIME] channel at the [RUNTIME] step: about \$[RUNTIME] if that step converted at the site average. This is a what-if estimate, not a forecast.
 
 ## Recommended next steps
 

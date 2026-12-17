@@ -55,7 +55,7 @@ One row per ISO week (Monday start) x channel_group.
 | sessions, purchase_sessions, transactions, revenue_usd | as in dash_channel_device.csv |
 
 Two caveats for the revenue line: purchases from Nov 1 to Nov 10 have no transaction_id, so their revenue can't be
-deduplicated; and revenue in the week starting 2021-01-25 is understated by $0 purchases with no id.
+deduplicated; and revenue in the week starting 2021-01-25 is understated by \$0 purchases with no id.
 
 ## dash_products.csv
 

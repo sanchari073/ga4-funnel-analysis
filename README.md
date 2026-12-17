@@ -2,7 +2,7 @@
 
 Google Merchandise Store GA4 data · BigQuery SQL · Looker Studio
 
-> Modeled 3 months of GA4 event data in BigQuery into a session-level funnel, compared conversion by channel and device, and built a Looker Studio dashboard showing [RUNTIME] as the largest drop-off, worth $[RUNTIME] if closed to the site average.
+> Modeled 3 months of GA4 event data in BigQuery into a session-level funnel, compared conversion by channel and device, and built a Looker Studio dashboard showing [RUNTIME] as the largest drop-off, worth \$[RUNTIME] if closed to the site average.
 
 **Status:** Stage 0 (project setup) complete. Numbers marked `[RUNTIME]` are filled only from real query results.
 

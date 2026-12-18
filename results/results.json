@@ -7,7 +7,7 @@
   "pct_sessions_no_session_source": 26.26,
   "pct_sessions_unknown_channel": 32.9,
   "pct_sessions_self_referral": 17.72,
-  "pct_sessions_outside_baseline": 50.62,
+  "pct_sessions_outside_baseline": 50.67,
   "funnel_headline": "open",
   "funnel_closed_view_item_sessions": 77020,
   "funnel_open_view_item_sessions": 77020,
@@ -23,6 +23,7 @@
   "funnel_open_purchase_sessions": 4848,
   "closed_funnel_purchase_sessions_dropped": 3056,
   "closed_funnel_pct_purchase_sessions_dropped": 63.04,
+  "purchase_sessions_shipping_before_checkout": 1038,
   "item_revenue_usd": 340601.0,
   "item_vs_session_revenue_gap_usd": 46.0,
   "conv_rate_by_channel": {
@@ -64,5 +65,21 @@
     "low": 8882.01,
     "high": 12165.25
   },
+  "dq_purchase_events": 5692,
+  "dq_no_id_purchase_events": 906,
+  "dq_purchases_before_first_id": 421,
+  "dq_zero_revenue_transactions": 450,
+  "dq_repeated_txn_ids": 326,
+  "dq_repeated_same_session": 311,
+  "dq_repeated_across_users": 15,
+  "dq_sessions_without_session_start": 5272,
+  "dq_purchase_sessions_without_checkout": 3,
+  "dq_users_2plus_first_mediums": 41164,
+  "dq_view_item_events_without_items": 144192,
+  "dq_view_item_events_with_items": 241876,
+  "dq_view_item_events_with_12_items": 219633,
+  "dq_first_date_with_txn_id": "2020-11-11",
+  "dq_user_medium_share_sum_pct": 121.62,
+  "dq_pct_view_item_events_with_12_items": 90.8,
   "total_bytes_processed": 15403599646
 }
